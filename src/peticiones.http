@@ -1,0 +1,32 @@
+### Recuperar todos los usuarios (Get All)
+GET http://localhost:3000/api/v1/user
+
+### Recuperar usuario (Get One)
+GET http://localhost:3000/api/v1/user/1
+
+### Crear usuario (Add)
+POST http://localhost:3000/api/v1/user
+Content-Type: application/json
+
+{
+    "id": 3,
+    "dni": "45111222",
+    "name": "Adrián",
+    "surname": "Meca",
+    "email": "adrianmeca@gmail.com"
+}
+
+### Modificar usuario (Update)
+PUT http://localhost:3000/api/v1/user/3
+Content-Type: application/json
+
+{
+    "id": 3,
+    "dni": "45111222",
+    "name": "Joel",
+    "surname": "Arnold",
+    "email": "joelarnold@gmail.com"
+}
+
+### Eliminar usuario (Delete)
+DELETE http://localhost:3000/api/v1/user/3
